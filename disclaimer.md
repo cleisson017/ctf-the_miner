@@ -1,0 +1,2 @@
+Aviso Legal:
+Este relatório completo, incluindo textos e prints, foi desenvolvido exclusivamente para fins educacionais e de portfólio profissional, utilizando dados fornecidos em ambiente controlado pela FIAP durante o curso de pós-graduação em Cybersecurity - Blue Team Ops.
